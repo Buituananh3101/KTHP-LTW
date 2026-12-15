@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\shared\\buituananh_maincontent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\shared\\buituananh_maincontent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\shared\\components\\brand\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\shared\\components\\brand\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\shared\\buituananh_brand.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\shared\\buituananh_brand.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\shared\\buituananh_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\shared\\buituananh_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\khachhang\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\khachhang\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\home\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\home\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\shared\\buituananh_navigation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\shared\\buituananh_navigation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\models\\mucdieuhuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\models\\mucdieuhuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\shared\\buituananh_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\shared\\buituananh_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de kthp\\buituananh_241230653\\buituananh_241230653\\views\\shared\\buituananh_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7F1307-FF2E-4633-8E05-7261D34419A0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\shared\\buituananh_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Shared\\Components\\Brand\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T01:05:04.732Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BuiTuanAnh_Brand.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Brand.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Brand.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Brand.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Brand.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T00:58:15.202Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BuiTuanAnh_MainContent.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_MainContent.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_MainContent.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_MainContent.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_MainContent.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T00:54:18.187Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA5wCcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T00:54:09.952Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T00:54:13.252Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BuiTuanAnh_Header.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Header.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Header.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Header.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Header.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T00:53:54.84Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\KhachHang\\Create.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\KhachHang\\Create.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\KhachHang\\Create.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\KhachHang\\Create.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T01:14:58.965Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Home\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Home\\SignUp.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Home\\SignUp.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Home\\SignUp.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T01:14:54.97Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BuiTuanAnh_Navigation.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Navigation.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Navigation.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Navigation.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Navigation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T01:01:26.308Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Models\\KhachHang.cs",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Models\\KhachHang.cs",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Models\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T01:16:32.355Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MucDieuHuong.cs",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Models\\MucDieuHuong.cs",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Models\\MucDieuHuong.cs",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Models\\MucDieuHuong.cs",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Models\\MucDieuHuong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T01:16:31.846Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Models\\SanPham.cs",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Models\\SanPham.cs",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T01:04:57.721Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BuiTuanAnh_Layout.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Layout.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Layout.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Layout.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T01:01:27.831Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Program.cs",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Program.cs",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Program.cs",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T01:01:22.071Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BuiTuanAnh_Footer.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Footer.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Footer.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De KTHP\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Footer.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Footer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T01:00:34.588Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

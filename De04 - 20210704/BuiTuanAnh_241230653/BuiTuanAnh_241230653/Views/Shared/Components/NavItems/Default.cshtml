@@ -1,0 +1,9 @@
+@model List<NavItem>
+
+<ul class="nav navbar-nav">
+    <li class="active"><a asp-controller="Home" asp-action="Index" class="act">Bùi Tuấn Anh</a></li>
+    @foreach (var item in Model)
+    {
+        <li><a href="#">@item.NavNameVn</a></li>
+    }
+</ul>

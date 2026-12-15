@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75242386-C769-37D6-D3B2-DA9B8EF4C2D0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de04 - 20210704\\buituananh_241230653\\buituananh_241230653\\views\\shared\\buituananh_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{75242386-C769-37D6-D3B2-DA9B8EF4C2D0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\views\\shared\\buituananh_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75242386-C769-37D6-D3B2-DA9B8EF4C2D0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de04 - 20210704\\buituananh_241230653\\buituananh_241230653\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75242386-C769-37D6-D3B2-DA9B8EF4C2D0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75242386-C769-37D6-D3B2-DA9B8EF4C2D0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de04 - 20210704\\buituananh_241230653\\buituananh_241230653\\viewcomponents\\navitemsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75242386-C769-37D6-D3B2-DA9B8EF4C2D0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\viewcomponents\\navitemsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75242386-C769-37D6-D3B2-DA9B8EF4C2D0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|d:\\code\\kthp-ltw-luyende\\de04 - 20210704\\buituananh_241230653\\buituananh_241230653\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75242386-C769-37D6-D3B2-DA9B8EF4C2D0}|BuiTuanAnh_241230653\\BuiTuanAnh_241230653.csproj|solutionrelative:buituananh_241230653\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BuiTuanAnh_Layout.cshtml",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Layout.cshtml",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Layout.cshtml",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Layout.cshtml",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Views\\Shared\\BuiTuanAnh_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T09:53:28.628Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T09:53:17.05Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavItemsViewComponent.cs",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\ViewComponents\\NavItemsViewComponent.cs",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\ViewComponents\\NavItemsViewComponent.cs",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\ViewComponents\\NavItemsViewComponent.cs",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\ViewComponents\\NavItemsViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T09:53:11.471Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Program.cs",
+              "RelativeDocumentMoniker": "BuiTuanAnh_241230653\\Program.cs",
+              "ToolTip": "D:\\CODE\\KTHP-LTW-LuyenDe\\De04 - 20210704\\BuiTuanAnh_241230653\\BuiTuanAnh_241230653\\Program.cs",
+              "RelativeToolTip": "BuiTuanAnh_241230653\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T09:53:05.742Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

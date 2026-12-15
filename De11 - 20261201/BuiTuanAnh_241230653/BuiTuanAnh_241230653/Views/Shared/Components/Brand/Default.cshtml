@@ -1,0 +1,10 @@
+﻿@model List<Category>
+
+@foreach(var x in Model)
+{
+	<div class="col-md-2 w3layouts-brand">
+		<div class="brands-w3l">
+			<p><a id="@x.Id">@x.NameVn</a></p>
+		</div>
+	</div>
+}
