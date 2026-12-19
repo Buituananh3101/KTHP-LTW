@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+@model List<SanPham>
+<div id="content">
+    <partial name="BuiTuanAnh_MainContent" model="Model" />
+</div>
+
+@section Scripts {
+    <script>
+        $("#country1").change(function () {
+            $.ajax({
+                url: "@Url.Action("Loc", "Home")",
+                data: { id: $(this).val() },
+                success: function (response) {
+                    $("#content").html(response);
+                }
+            });
+        });
+    </script>
+}

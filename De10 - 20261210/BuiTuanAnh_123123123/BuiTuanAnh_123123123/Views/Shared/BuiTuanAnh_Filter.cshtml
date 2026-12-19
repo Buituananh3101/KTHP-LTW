@@ -1,0 +1,13 @@
+﻿<div class="sorting-list">
+	<div class="sorting-left">
+		<select id="country1" onchange="" class="frm-field required sect">
+			<option value="0"><i class="fa fa-arrow-right" aria-hidden="true"></i>Tất cả</option>
+			
+			@await Component.InvokeAsync("DanhMuc")
+			
+		</select>
+	</div>
+	<div class="sorting-text">Filtering By Categories</div>
+	<div class="clearfix"></div>
+</div>
+<!-- //filter -->
